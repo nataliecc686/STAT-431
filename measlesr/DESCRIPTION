@@ -3,9 +3,9 @@ Title: Tools for Exploring and Visualizing Global Measles Case Data
 Version: 0.0.0.9000
 Authors@R: 
     c(person("Aryan", "Ajith Nair", , "ajithnai@calpoly.edu", role = c("aut", "cre")),
-    person("Amanda", "Dong", , "email1@calpoly.edu", role = "aut"),
-    person("Natalie", "Cartwright", , "email2@calpoly.edu", role = "aut"),
-    person("Zita", "Tam", , "email3@calpoly.edu", role = "aut"))
+    person("Amanda", "Dong", , "amdong@calpoly.edu", role = "aut"),
+    person("Natalie", "Cartwright", , "nacartwr@calpoly.edu", role = "aut"),
+    person("Zita", "Tam", , "ztam@calpoly.edu", role = "aut"))
 Description: A collection of functions for loading, summarising, and visualizing
     global measles case data sourced from the WHO via the Tidy Tuesday project
     (2025-06-24 release). Provides tools for trend analysis, detection
